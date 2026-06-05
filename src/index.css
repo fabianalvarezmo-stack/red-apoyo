@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Atkinson Hyperlegible", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Accessiblity First Colors */
+  --color-primary: #002045;
+  --color-on-primary: #ffffff;
+  --color-secondary: #b52426;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ff5a55;
+  --color-on-secondary-container: #600008;
+  --color-tertiary: #002715;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed: #9ff5c1;
+  --color-on-tertiary-fixed: #002111;
+  --color-background-primary: #f7fafc;
+  --color-outline-variant: #c4c6cf;
+}
+
+/* Custom Accessibility Rules */
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-background-primary);
+  color: #181c1e;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Accessible ring and contrast focus styles */
+button:focus-visible, 
+input:focus-visible, 
+select:focus-visible {
+  outline: 4px solid #ff5a55;
+  outline-offset: 2px;
+}
+
+/* Ensure easy scrolling on mobile devices */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f4f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4c6cf;
+  border-radius: 9999px;
+}
+

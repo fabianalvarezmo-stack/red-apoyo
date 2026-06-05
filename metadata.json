@@ -1,0 +1,6 @@
+{
+  "name": "Red de Apoyo",
+  "description": "Una red de apoyo accesible para adultos mayores para combatir la soledad, con recordatorios interactivos, botón de auxilio SOS y un asistente inteligente de acompañamiento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
